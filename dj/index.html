@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PadDJ トラックパッドで DJ</title>
+<meta name="description" content="MacBook のトラックパッドが2デッキの DJ 機材になる Mac アプリ">
+<meta property="og:title" content="PadDJ トラックパッドで DJ"><meta property="og:image" content="../assets/dj-poster.jpg"><meta name="theme-color" content="#000000">
+<link rel="icon" href="../assets/PadDJ.png"><link rel="stylesheet" href="../assets/base.css">
+<style>
+.land{height:620vh;position:relative}
+.stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+.stick canvas,.stick .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.say{position:absolute;inset:auto 0 0;padding:160px 24px 9vh;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.82) 62%);will-change:opacity}
+.say p{font-size:clamp(19px,2vw,26px);color:var(--ink);margin-top:14px}
+.say .get{margin-top:26px}
+.shot{position:relative;margin-top:150px}
+.shot figure{width:min(1680px,100%);margin-inline:auto}.shot img{width:100%}
+.shot .wrap{display:grid;grid-template-columns:7fr 5fr;gap:24px 64px;align-items:end;margin-bottom:44px}
+.shot.flip .wrap{grid-template-columns:5fr 7fr}.shot.flip h2{order:2}
+.shot figure:after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(transparent,#000)}
+.learn{padding:170px 0 60px}.learn ol{list-style:none;padding:0;margin-top:52px;columns:2;column-gap:64px;counter-reset:n}
+.learn li{counter-increment:n;break-inside:avoid;display:grid;grid-template-columns:2.2ch 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line);font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.4}
+.learn li:before{content:counter(n);color:var(--a)}.learn li:nth-child(n+5):before{color:var(--b)}
+.learn .lead{margin-top:18px;max-width:34em}
+.limits{padding:0 0 130px}.limits ul{padding:0;list-style:none;color:var(--sub)}.limits li{padding:14px 0;border-top:1px solid var(--line)}.limits h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:24px}
+@media(max-width:760px){.land{height:480vh}.shot{margin-top:96px}.shot .wrap,.shot.flip .wrap{grid-template-columns:1fr}.shot.flip h2{order:0}.learn{padding-top:110px}.learn ol{columns:1}}
+@media(prefers-reduced-motion:reduce){.land{height:auto}.stick{position:relative}.stick canvas{display:none}}
+</style>
+</head>
+<body>
+<header class="bar"><a class="name" href="#top"><img src="../assets/PadDJ.png" alt="">PadDJ</a><a class="other" href="../edge/">PadEdge</a><a class="get" href="https://github.com/yuuyuu86/trackpad-apps/releases/latest/download/PadDJ.zip">ダウンロード</a></header>
+<main id="top">
+<section class="land" aria-label="DJ 機材がトラックパッドに載り キーキャップに「はじめてトラックパッドに DJ が乗った」と並ぶ">
+  <div class="stick"><img class="still" src="frames/0000.webp" alt=""><canvas></canvas>
+    <div class="say"><h1>トラックパッドで DJ</h1><p>スクロールすると機材が載ります</p><a class="get" href="https://github.com/yuuyuu86/trackpad-apps/releases/latest/download/PadDJ.zip">PadDJ をダウンロード</a></div>
+  </div>
+</section>
+<section class="shot"><div class="wrap"><h2>こすれば<br>スクラッチ</h2><p>指を置くとレコードが止まり 回した分だけ音が動きます 2本指でなぞると音がこもったり軽くなったりします</p></div><figure><img src="../assets/dj-scratch.webp" width="1920" height="1080" loading="lazy" alt="光るレコードに指を置いている様子"></figure></section>
+<section class="shot flip"><div class="wrap"><h2>曲から曲へ<br>なめらかに</h2><p>SYNC に触れるとテンポと拍がそろいます 下端をなぞれば次の曲へ切り替わります</p></div><figure><img src="../assets/dj-mix.webp" width="1920" height="1080" loading="lazy" alt="2つの曲の波形とレコードが並ぶ PadDJ の画面"></figure></section>
+<section class="shot"><div class="wrap"><h2>いま流れている<br>音も使える</h2><p>手持ちの曲のほかに Spotify や YouTube で再生中の音もデッキに載せられます</p></div><figure><img src="../assets/dj-hero.webp" width="1920" height="1080" loading="lazy" alt="トラックパッドに DJ 機材が載った Mac"></figure></section>
+<section class="learn"><div class="wrap"><h2>はじめてでも<br>8つの練習</h2><p class="lead">触る場所が光るので その通りに動かすだけ デモ曲も入っています</p>
+<ol><li>2曲をつなぐ</li><li>次の曲を流すタイミング</li><li>ループで盛り上げる</li><li>エコーで曲を切り替える</li><li>目印で曲をアレンジ</li><li>スクラッチ</li><li>SYNC を使わずに合わせる</li><li>合う曲の選び方</li></ol></div></section>
+<section class="start" id="get"><img src="../assets/PadDJ.png" alt=""><h2>あなたの Mac に<br>DJ 機材を</h2><a class="get" href="https://github.com/yuuyuu86/trackpad-apps/releases/latest/download/PadDJ.zip">PadDJ をダウンロード</a><p class="need">トラックパッドつきの Mac / macOS 14 以降</p></section>
+<section class="first"><div class="wrap"><h2>最初の開き方</h2><ol><li>ダウンロードした PadDJ を「アプリケーション」に入れて開く</li><li>止められたら「完了」を押し「システム設定」の「プライバシーとセキュリティ」を開く</li><li>下のほうにある「このまま開く」を押して Mac のパスワードを入れる</li></ol><p class="why">Apple の公証を受けていないため 最初の1回だけこの操作が必要です</p></div></section>
+<section class="limits"><div class="wrap"><h2>できないこと</h2><ul><li>Apple Music などコピー防止つきの曲ファイルの読み込み</li><li>ヘッドホンだけで次の曲を先に聴くこと</li><li>アプリの音を載せているときの録音</li></ul></div></section>
+</main>
+<footer><div class="wrap"><a href="../edge/">PadEdge</a><a href="https://github.com/yuuyuu86/trackpad-apps">GitHub</a><span>Mac は Apple Inc. の商標です</span></div></footer>
+<script>
+const land=document.querySelector('.land'),cv=document.querySelector('canvas'),g=cv.getContext('2d'),say=document.querySelector('.say'),N=160
+const small=innerWidth<=760,dir=small?'frames-s/':'frames/',pics=Array(N),calm=matchMedia('(prefers-reduced-motion: reduce)').matches
+let shown=-1,want=0,at=0
+const name=i=>dir+String(i).padStart(4,'0')+'.webp'
+function load(i){if(pics[i])return;const p=pics[i]=new Image();p.onload=()=>{p.ok=true;shown=-1};p.src=name(i)}
+function nearest(i){for(let d=0;d<N;d++){if(pics[i-d]?.ok)return i-d;if(pics[i+d]?.ok)return i+d}return -1}
+function size(){const r=Math.min(devicePixelRatio,2);cv.width=cv.clientWidth*r;cv.height=cv.clientHeight*r;shown=-1}
+function tick(){
+  const span=land.offsetHeight-innerHeight,x=Math.min(1,Math.max(0,(scrollY-land.offsetTop)/span))
+  want=Math.min(1,x/.93)*(N-1);at+=(want-at)*.18;if(Math.abs(want-at)<.05)at=want   // 少し遅れて付いてくる
+  const i=nearest(Math.round(at))
+  if(i>=0&&i!==shown){const p=pics[i],k=(cv.width/cv.height>p.width/p.height)?cv.width/p.width:cv.height/p.height
+    // 縦長の画面では文字の行が切れないように、幅の約7割が入るところまで引く
+    const f=cv.width<cv.height?Math.max(cv.width/p.width*1.45,0):k,w=p.width*f,h=p.height*f
+    g.fillStyle='#000';g.fillRect(0,0,cv.width,cv.height);g.drawImage(p,(cv.width-w)/2,(cv.height-h)/2,w,h);shown=i}
+  const o=Math.max(0,1-x/.06);say.style.opacity=o;say.style.visibility=o?'visible':'hidden'
+  requestAnimationFrame(tick)
+}
+if(!calm){addEventListener('resize',size);size()
+  // 粗く読んでから間を埋める。どこまで読めていても近いコマを出せる
+  for(const s of[16,8,4,2,1])for(let i=0;i<N;i+=s)load(i)
+  load(N-1);tick()}
+else document.querySelector('.still').src='frames/0159.webp'
+</script>
+</body></html>
